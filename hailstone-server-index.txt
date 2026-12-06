@@ -10,6 +10,18 @@ serial 1796526424
 # discord <id> <https url>                         (optional)
 # web     <id> <https url>                         (optional)
 # addon   <id> <add-on name> required|recommended  (optional; the add-on must be in hailstone-addon-index.txt)
+server  bastion login.bastiongame.com 5999
+name    bastion Bastion
+desc    bastion Seasonal per-character progression.
+discord bastion https://discord.gg/xz4x4mDPZ
+web     bastion https://bastiongame.com
+addon   bastion crest required
+addon   bastion sentinel required
+addon   bastion dicewatch recommended
+addon   bastion dpsmeter recommended
+addon   bastion stow recommended
+addon   bastion suitcase recommended
+
 server  projecttriune eq-emulator.com 5999
 name    projecttriune Project Triune
 desc    projecttriune Multi class server allowing up to 3 classes per toon, boxing, and automation allowed.
