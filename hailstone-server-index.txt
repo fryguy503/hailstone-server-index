@@ -1,5 +1,5 @@
 hailstone-server-index 1
-serial 1796522266
+serial 1796526424
 # EQEmu servers that Hailstone's login screen lists under Find servers. A player picks one and presses Add, and it
 # becomes a saved server. Format and how to list a server: README.md. Keep blocks alphabetical by id. A maintainer
 # signs the file with tools/sign.sh after every change.
@@ -10,4 +10,10 @@ serial 1796522266
 # discord <id> <https url>                         (optional)
 # web     <id> <https url>                         (optional)
 # addon   <id> <add-on name> required|recommended  (optional; the add-on must be in hailstone-addon-index.txt)
-signature 9bb0eea56122069eeeb19472d3e77fc89cc31ca3c8bd7884f2f943275f107f790c740a3e62eec79283fe3da88f9bac1cc5526eef8e51a865f5442cd44c1e6c01
+server  projecttriune eq-emulator.com 5999
+name    projecttriune Project Triune
+desc    projecttriune Multi class server allowing up to 3 classes per toon, boxing, and automation allowed.
+discord projecttriune https://discord.gg/NJPbR3J5H
+web     projecttriune https://nms.bestemu.com/
+addon   projecttriune projecttriune required
+signature e37e6c1008318ec7d15fdffc09d53b813c01eed91b58ce315f663c88e8ef4e063a10f9dddc581de05c258f74d384de55e5a5aad2429b5ddff82cc786ee1cbf04
