@@ -12,7 +12,7 @@ serial 1796526794
 # addon   <id> <add-on name> required|recommended  (optional; the add-on must be in hailstone-addon-index.txt)
 server  bastion login.bastiongame.com 5999
 name    bastion Bastion
-desc    bastion Seasonal per-character progression.
+desc    bastion Seasonal EverQuest progression with per-character unlocks. Advance through raiding, questing, or tradeskills, with content capped at Dragons of Norrath.
 discord bastion https://discord.gg/xz4x4mDPZ
 web     bastion https://bastiongame.com
 addon   bastion crest required
