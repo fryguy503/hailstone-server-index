@@ -1,0 +1,6 @@
+- [ ] The server is public, reachable from the internet, and accepts RoF2 clients.
+- [ ] I run the server or am on its staff.
+- [ ] I tested the address and port with Hailstone.
+- [ ] Every add-on it names is in hailstone-addon-index.
+- [ ] The description is factual.
+- [ ] `python3 tools/check_index.py` passes.

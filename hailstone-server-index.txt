@@ -1,0 +1,11 @@
+hailstone-server-index 1
+# EQEmu servers that Hailstone's login screen lists under Find servers. A player picks one and presses Add, and it
+# becomes a saved server. Format and how to list a server: README.md. Keep blocks alphabetical by id. A maintainer
+# signs the file with tools/sign.sh after every change.
+#
+# server  <id> <host> <port>
+# name    <id> <name players see>
+# desc    <id> <one or two factual sentences>
+# discord <id> <https url>                         (optional)
+# web     <id> <https url>                         (optional)
+# addon   <id> <add-on name> required|recommended  (optional; the add-on must be in hailstone-addon-index.txt)
